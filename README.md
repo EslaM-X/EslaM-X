@@ -77,6 +77,25 @@ Authorization Firewall · Execution Verification · Verifiable Consent Receipts
 
 <!-- AI:BEGIN -->
 
+<div align="center">
+
+## 🏅 Merged upstream — Stellar Agent Wallet by Soneso
+
+<a href="https://github.com/Soneso/stellar-agent-wallet/pull/891"><img src="./assets/brand/upstream-soneso.svg" width="100%" alt="PR #891 merged into Soneso/stellar-agent-wallet"/></a>
+
+<a href="https://github.com/Soneso/stellar-agent-wallet/pull/891"><img src="https://img.shields.io/badge/PR%20%23891-MERGED-3fdc8a?style=for-the-badge&logo=github&labelColor=0B0F14"/></a>
+<a href="https://github.com/Soneso/stellar-agent-wallet/actions/runs/46297607118"><img src="https://img.shields.io/badge/CI%20run-passed-3fdc8a?style=for-the-badge&logo=githubactions&labelColor=0B0F14"/></a>
+<a href="https://github.com/Soneso/stellar-agent-wallet"><img src="https://img.shields.io/badge/Stellar-Agent%20Wallet-D4A24C?style=for-the-badge&logo=stellar&labelColor=0B0F14"/></a>
+
+</div>
+
+**Proving the tests can catch failure.** I added a mutation mode to the project's docs style self-test: **15 controls** covering **11 rule regexes** and **4 checker guards**. Each control changes one rule in a temporary copy of the checker and confirms the test fails, so a broken quality gate can never pass silently. It now runs in CI and in the local gate registry, documented in a control matrix.
+
+> *"Thanks for the mutation controls and the table… Merged, thanks for the controls and the matrix."* — **Christian Rogobete**, maintainer
+
+---
+
+
 ### CoreGuard — Execution Trust. Verifiable.
 
 **VERIFY · PROTECT · EMPOWER. Evidence over claims.**
