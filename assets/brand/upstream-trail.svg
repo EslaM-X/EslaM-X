@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#FFF4D6"/><stop offset=".5" stop-color="#F5C66B"/><stop offset="1" stop-color="#B8862F"/></linearGradient>
+<linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1610"/><stop offset="1" stop-color="#0b0b0d"/></linearGradient>
+<radialGradient id="h" cx=".85" cy=".2" r=".6"><stop offset="0" stop-color="#F5C66B" stop-opacity=".22"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<radialGradient id="c" cx=".1" cy=".9" r=".55"><stop offset="0" stop-color="#43d9f5" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="320" rx="22" fill="#07070a"/><rect width="1200" height="320" rx="22" fill="url(#h)"/><rect width="1200" height="320" rx="22" fill="url(#c)"/>
+<rect x="6" y="6" width="1188" height="308" rx="18" fill="none" stroke="url(#g)" stroke-width="2"/>
+<text x="50" y="46" font-size="14" letter-spacing="4" fill="#cfa856">UPSTREAM TRAIL · SONESO / STELLAR AGENT WALLET</text>
+<text x="1150" y="46" text-anchor="end" font-size="14" font-weight="700" letter-spacing="3" fill="#3fdc8a">2 PRs MERGED · 1 ISSUE CLOSED · 41 CONTROLS</text>
+<line x1="240" y1="150" x2="960" y2="150" stroke="#D4A24C" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 8"/>
+<line x1="240" y1="150" x2="960" y2="150" stroke="url(#g)" stroke-width="3" stroke-dasharray="70 650"><animate attributeName="stroke-dashoffset" from="720" to="0" dur="3.2s" repeatCount="indefinite"/></line>
+<path d="M538 143 l10 7 l-10 7 M938 143 l10 7 l-10 7" fill="none" stroke="#D4A24C" stroke-width="2"/>
+<g transform="translate(200,150)"><circle r="40" fill="none" stroke="#3fdc8a" stroke-width="2" opacity=".8"><animate attributeName="r" values="36;46;36" dur="2.4s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;.2;.8" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle r="30" fill="#0b0f12" stroke="#3fdc8a" stroke-width="2.5"/>
+<path d="M-12 0 l8 9 l17 -19" fill="none" stroke="#3fdc8a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text y="-58" text-anchor="middle" font-size="26" font-weight="800" fill="url(#g)">PR #891</text>
+<text y="70" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="2.5" fill="#3fdc8a">MERGED · NOV 29</text>
+<text y="96" text-anchor="middle" font-size="17" fill="#e9edf2">15 mutation controls</text>
+<text y="118" text-anchor="middle" font-size="14" fill="#9aa4b1">docs style self-test</text></g><g transform="translate(600,150)"><circle r="40" fill="none" stroke="#43d9f5" stroke-width="2" opacity=".8"><animate attributeName="r" values="36;46;36" dur="2.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;.2;.8" dur="2.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle r="30" fill="#0b0f12" stroke="#43d9f5" stroke-width="2.5"/>
+<text y="8" text-anchor="middle" font-size="22" font-weight="800" fill="#43d9f5">#</text>
+<text y="-58" text-anchor="middle" font-size="26" font-weight="800" fill="url(#g)">ISSUE #322</text>
+<text y="70" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="2.5" fill="#43d9f5">OPENED BY THE MAINTAINER</text>
+<text y="96" text-anchor="middle" font-size="17" fill="#e9edf2">--mutations [NAME] mode</text>
+<text y="118" text-anchor="middle" font-size="14" fill="#9aa4b1">for the vendored Wasm self-test</text></g><g transform="translate(1000,150)"><circle r="40" fill="none" stroke="#3fdc8a" stroke-width="2" opacity=".8"><animate attributeName="r" values="36;46;36" dur="2.4s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;.2;.8" dur="2.4s" begin="1.6s" repeatCount="indefinite"/></circle>
+<circle r="30" fill="#0b0f12" stroke="#3fdc8a" stroke-width="2.5"/>
+<path d="M-12 0 l8 9 l17 -19" fill="none" stroke="#3fdc8a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text y="-58" text-anchor="middle" font-size="26" font-weight="800" fill="url(#g)">PR #899</text>
+<text y="70" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="2.5" fill="#3fdc8a">MERGED · NOV 30 · CLOSED #322</text>
+<text y="96" text-anchor="middle" font-size="17" fill="#e9edf2">26 / 26 controls passed</text>
+<text y="118" text-anchor="middle" font-size="14" fill="#9aa4b1">Bash 3.2 · ShellCheck · preflight</text></g>
+<text x="600" y="300" text-anchor="middle" font-size="13" fill="#9aa4b1" font-style="italic">First contribution → maintainer-scoped follow-up → shipped and closed. Real review, both ways.</text></svg>
