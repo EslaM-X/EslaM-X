@@ -81,11 +81,38 @@ Authorization Firewall · Execution Verification · Verifiable Consent Receipts
 
 ## 🏅 Merged upstream — Stellar Agent Wallet by Soneso
 
+**2 pull requests merged · 1 maintainer issue closed · 41 mutation controls shipped**
+
+<a href="https://github.com/Soneso/stellar-agent-wallet/pulls?q=is%3Apr+author%3AEslaM-X+is%3Amerged"><img src="./assets/brand/upstream-trail.svg" width="100%" alt="Upstream trail: PR #891 merged, issue #322, PR #899 merged and closed #322"/></a>
+
+<a href="https://github.com/Soneso/stellar-agent-wallet/pulls?q=is%3Apr+author%3AEslaM-X+is%3Amerged"><img src="https://img.shields.io/badge/Merged%20PRs-2-3fdc8a?style=for-the-badge&logo=github&labelColor=0B0F14"/></a>
+<a href="https://github.com/Soneso/stellar-agent-wallet/issues/322"><img src="https://img.shields.io/badge/Issue%20%23322-CLOSED-8957e5?style=for-the-badge&logo=github&labelColor=0B0F14"/></a>
+<a href="https://github.com/Soneso/stellar-agent-wallet"><img src="https://img.shields.io/badge/Stellar-Agent%20Wallet-D4A24C?style=for-the-badge&logo=stellar&labelColor=0B0F14"/></a>
+
+### ✦ Latest — PR #899 · closes issue #322
+
+<a href="https://github.com/Soneso/stellar-agent-wallet/pull/899"><img src="./assets/brand/upstream-soneso-899.svg" width="100%" alt="PR #899 merged into Soneso/stellar-agent-wallet, closing issue #322"/></a>
+
+<a href="https://github.com/Soneso/stellar-agent-wallet/pull/899"><img src="https://img.shields.io/badge/PR%20%23899-MERGED-3fdc8a?style=for-the-badge&logo=github&labelColor=0B0F14"/></a>
+<a href="https://github.com/Soneso/stellar-agent-wallet/issues/322"><img src="https://img.shields.io/badge/Issue%20%23322-CLOSED-8957e5?style=for-the-badge&logo=github&labelColor=0B0F14"/></a>
+<a href="https://github.com/Soneso/stellar-agent-wallet/pull/899"><img src="https://img.shields.io/badge/Mutation%20controls-26%2F26-3fdc8a?style=for-the-badge&labelColor=0B0F14"/></a>
+
+</div>
+
+**From a maintainer's issue to a shipped feature.** Christian Rogobete opened [issue #322](https://github.com/Soneso/stellar-agent-wallet/issues/322) asking for a selectable mutation mode in the vendored Wasm self-test. I built `--mutations [NAME]`: run every control, or one by name. An unknown name lists the controls and exits **2**, a failing control is reported by name and exits **1**, and the original suite stays intact, **29 cases · 102 corpus rows · 3 inline controls**. In CI, **26 of 26** mutation controls passed.
+
+**A real review, both ways.** Over 7 commits the maintainer's review caught a control that could pass without its mutant running, an early exit that could be mistaken for a correct result, shared test folders, a ShellCheck failure and a Bash 3.2 gap on macOS. I fixed them on the new head, and Christian added a final commit for Bash 3.2 empty arrays under `set -u`, empty control names and preflight selection before merging into `next` on **Nov 30, 2026**.
+
+> *"Merged, thanks for the controls and for checking the new head. I closed #322."* — **Christian Rogobete**, maintainer
+
+<div align="center">
+
+### ✦ First — PR #891
+
 <a href="https://github.com/Soneso/stellar-agent-wallet/pull/891"><img src="./assets/brand/upstream-soneso.svg" width="100%" alt="PR #891 merged into Soneso/stellar-agent-wallet"/></a>
 
 <a href="https://github.com/Soneso/stellar-agent-wallet/pull/891"><img src="https://img.shields.io/badge/PR%20%23891-MERGED-3fdc8a?style=for-the-badge&logo=github&labelColor=0B0F14"/></a>
 <a href="https://github.com/Soneso/stellar-agent-wallet/actions/runs/46297607118"><img src="https://img.shields.io/badge/CI%20run-passed-3fdc8a?style=for-the-badge&logo=githubactions&labelColor=0B0F14"/></a>
-<a href="https://github.com/Soneso/stellar-agent-wallet"><img src="https://img.shields.io/badge/Stellar-Agent%20Wallet-D4A24C?style=for-the-badge&logo=stellar&labelColor=0B0F14"/></a>
 
 </div>
 
@@ -154,6 +181,7 @@ Nine projects. **Evidence over claims.**
 
 Open-source contributions across blockchain infrastructure, developer tooling and robotics:
 
+- **Soneso · Stellar Agent Wallet** — **2 merged PRs** [#899](https://github.com/Soneso/stellar-agent-wallet/pull/899) (closed issue [#322](https://github.com/Soneso/stellar-agent-wallet/issues/322)) and [#891](https://github.com/Soneso/stellar-agent-wallet/pull/891), merged by maintainer **Christian Rogobete**.
 - **Pi Network** — [PiRC **PR #2**](https://github.com/PiNetwork/PiRC/pull/2), reviewed by Pi founder **Nicolas Kokkalis**.
 - **Stellar** — [stellar-core **PR #5409**](https://github.com/stellar/stellar-core/pull/5409).
 - **CNCF** — [buildpacks/pack **PR #2681**](https://github.com/buildpacks/pack/pull/2681).
@@ -215,6 +243,7 @@ it is verifiable.
 | I build Pi ecosystem platforms | [mapcap-ipo-frontendX](https://github.com/EslaM-X/mapcap-ipo-frontendX) · [mapcap-ipo-backendX](https://github.com/EslaM-X/mapcap-ipo-backendX) — equity ownership on Pi Network |
 | I build geo-trading platforms | **maplypi-backend** · **maplypi-frontend** — Geo-Trading, Supply Chain, Pi Integration |
 | I build enterprise operations systems | **Steinheim ERP** — invoicing, inventory, stock audits, reporting |
+| I contribute to AI-agent wallets | [Soneso stellar-agent-wallet](https://github.com/Soneso/stellar-agent-wallet) — merged [PR #899](https://github.com/Soneso/stellar-agent-wallet/pull/899) (closed #322) and [PR #891](https://github.com/Soneso/stellar-agent-wallet/pull/891), 41 mutation controls |
 | I contribute to Web3 protocols | [PiRC PR #2](https://github.com/PiNetwork/PiRC/pull/2), [stellar-core PR #5409](https://github.com/stellar/stellar-core/pull/5409) |
 | I contribute to CI/CD supply-chain security | [actionlint PR #729](https://github.com/rhysd/actionlint/pull/729), [buildpacks/pack PR #2681](https://github.com/buildpacks/pack/pull/2681) |
 | I contribute to machine-payable robotics (external OSS) | [fabricfoundation/RoboPay](https://github.com/fabricfoundation/RoboPay) — Atlas [PR #120](https://github.com/fabricfoundation/RoboPay/pull/120), Spot [PR #86](https://github.com/fabricfoundation/RoboPay/pull/86) · Go2 [PR #89](https://github.com/fabricfoundation/RoboPay/pull/89), all Tier-1 |
@@ -392,6 +421,7 @@ the CI badge reflects the real run, never a hard-coded claim.
 
 | Protocol | Contribution | Verifiable at |
 | --- | --- | --- |
+| [**Soneso — Stellar Agent Wallet**](https://github.com/Soneso/stellar-agent-wallet) | AI-agent wallet quality gates — `--mutations [NAME]` for the vendored Wasm self-test (26 controls) and mutation controls for the docs style self-test (15 controls) | [PR #899](https://github.com/Soneso/stellar-agent-wallet/pull/899) · [PR #891](https://github.com/Soneso/stellar-agent-wallet/pull/891) · [issue #322](https://github.com/Soneso/stellar-agent-wallet/issues/322) — both merged by maintainer Christian Rogobete |
 | [**Pi Network — PiRC**](https://github.com/PiNetwork/PiRC/pull/2) | Proposed PiRC1 utility standards: escrow lock proofs, dynamic `p_floor`, engagement-weighted PiPower, Sybil-resistant reporting | [PR #2](https://github.com/PiNetwork/PiRC/pull/2) — received technical review and feedback from Pi Network founder Nicolas Kokkalis |
 | [**Stellar — stellar-core**](https://github.com/stellar/stellar-core/pull/5409) | Contribution to the reference P2P implementation behind Stellar consensus | [PR #5409](https://github.com/stellar/stellar-core/pull/5409) |
 | [**rhysd/actionlint**](https://github.com/rhysd/actionlint/pull/729) | CI/CD supply-chain security — added new lint rule to catch unsafe patterns in GitHub Actions workflows | [PR #729](https://github.com/rhysd/actionlint/pull/729) |
